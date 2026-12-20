@@ -1,0 +1,8 @@
+node_modules
+.next
+.env
+*.sqlite*
+
+.checks/
+*.xlsx
+!public/recipients.xlsx
